@@ -1,0 +1,12 @@
+[project]
+name = "window-sound-panner"
+version = "0.1.0"
+description = "Pan app audio left and right based on window position on Windows."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pycaw>=20240210",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,1 @@
+"""Window Sound application package."""

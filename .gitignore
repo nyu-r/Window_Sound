@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+app_settings.json
+app_settings_rust.json
+target/
+csharp/WindowSoundCs/bin/
+csharp/WindowSoundCs/obj/
+rust/window_sound_rust/target/
+build/
+dist/
+WindowSound.spec
